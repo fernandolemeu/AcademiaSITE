@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta - Focus Fit</title>
+  <link rel="stylesheet" href="dieta.css">
+</head>
+<body>
+
+  <header>
+    <h1>Focus Fit</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="index.html">Planos</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Monte sua Dieta Personalizada</h2>
+      <p>Preencha as informações abaixo para receber uma dieta pré-configurada de acordo com seu objetivo.</p>
+    </section>
+
+    <form class="form-dieta" action="#" method="post">
+      <label>Nome completo:</label>
+      <input type="text" name="nome" placeholder="Seu nome" required>
+
+      <label>Idade:</label>
+      <input type="number" name="idade" placeholder="Ex: 25" required>
+
+      <label>Gênero:</label>
+      <select name="genero" required>
+        <option value="">Selecione</option>
+        <option>Masculino</option>
+        <option>Feminino</option>
+        <option>Outro</option>
+      </select>
+
+      <label>Peso (kg):</label>
+      <input type="number" step="0.1" name="peso" placeholder="Ex: 70.5" required>
+
+      <label>Altura (cm):</label>
+      <input type="number" name="altura" placeholder="Ex: 175" required>
+
+      <label>Objetivo:</label>
+      <select name="objetivo" required>
+        <option value="">Selecione</option>
+        <option>Emagrecimento</option>
+        <option>Ganho de Massa</option>
+        <option>Manutenção</option>
+      </select>
+
+      <label>Restrições alimentares:</label>
+      <input type="text" name="restricoes" placeholder="Ex: lactose, glúten, etc.">
+
+      <label>Alimentos que gosta:</label>
+      <input type="text" name="preferencias" placeholder="Ex: frango, batata, ovo">
+
+      <label>Alimentos que não gosta:</label>
+      <input type="text" name="nao_gosta" placeholder="Ex: peixe, fígado">
+
+      <button type="submit">Gerar Dieta</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Focus Fit - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

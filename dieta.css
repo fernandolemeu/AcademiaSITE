@@ -1,0 +1,128 @@
+/* ======= Focus Fit - Página de Dieta ======= */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root {
+  --roxo: #a073ff;
+  --preto: #0e0e0e;
+  --branco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background: var(--preto);
+  color: var(--branco);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ======= Cabeçalho ======= */
+header {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+  color: var(--roxo);
+  font-size: 1.5rem;
+}
+
+nav a {
+  color: var(--branco);
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--roxo);
+}
+
+/* ======= Conteúdo ======= */
+main {
+  flex: 1;
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.intro h2 {
+  color: var(--roxo);
+  margin-bottom: 0.5rem;
+}
+
+/* ======= Formulário ======= */
+.form-dieta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-dieta label {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.form-dieta input,
+.form-dieta select {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--branco);
+  font-size: 1rem;
+}
+
+.form-dieta input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-dieta select {
+  cursor: pointer;
+}
+
+.form-dieta button {
+  margin-top: 1rem;
+  background: var(--roxo);
+  color: var(--branco);
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-dieta button:hover {
+  background: #b594ff;
+  transform: translateY(-2px);
+}
+
+/* ======= Rodapé ======= */
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
